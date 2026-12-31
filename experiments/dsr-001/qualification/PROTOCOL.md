@@ -1,0 +1,15 @@
+# DSR qualification 01
+
+This correction supersedes the programme decision in wp01-wp03. Preserve all observations there as engineering evidence only. The original learner never qualified. Its scores cannot decide whether adaptive search or joint learning works. Parameter count alone cannot qualify a model. No programme-wide rejection or positive claim follows.
+
+The archived audit reconstructs evaluation queries and later adaptation inputs in original RNG order. A memory baseline stores only labels explicitly provided as adaptation targets, using identity on misses. This assesses what the metric permits. It cannot identify the neural learner's strategy. Original splits still separate task truth tables.
+
+The replacement diagnostic uses every development task, sorted by full-table digest. Within a task a single fixed permutation reserves the final 16 inputs. Neither training on that task nor demonstrations can include those queries. Support grows from 4 to 8, 20 and 48. These are distinct labelled states, not optimizer steps. No additional terminal results. The nearest control uses only the 81 training transformations, with first-match tie breaking. The coordinate control fits an offset and source independently per output. Rotate demonstration labels by one as a pairing control.
+
+## Pre-run decision for the sequence learner
+
+One bounded engineering qualification on CHAD. Seven 256-wide attention layers, four demonstration rows and one query row, fixed one-hot fields, random ordinary task sampling. No curriculum. Seed 271828, 1500 minibatches of 128. Evaluate once at the last step. No checkpoint picking. The architecture assumes that demonstration order is irrelevant. Compare the four-example endpoint on exactly the same development cases as the controls. Require at least 80% whole-output accuracy on training tasks, development accuracy above the strongest of copy, coordinate and nearest-table controls, and a drop of at least 10 percentage points under mispairing. These operational thresholds are provisional engineering choices. A pass supports replication only. A failure calls for diagnosis before a curriculum comparison.
+
+## Programme decisions
+
+Keep learner qualification separate from curriculum evidence. Next require repeated competence across seeds, a new task generator with genuinely new semantics and a separately locked evaluation set. Challenge shortcuts before use. Compare identical four-update task persistence, candidate sets and initialization. Charge discarded search, generation and scoring in timed end-to-end runs. Record peak memory and actual steps. Report accuracy at each budget and adaptation gain separately from initial ability. The earlier four-point mean is not an integrated area. Use paired seed-level differences and task-family uncertainty. Test selection signal against unscreened candidates on separate development episodes. A successful curriculum-only test allows the adaptive representation factorial experiment. No new spend, external certification or EXACT-SCALE reopening.
