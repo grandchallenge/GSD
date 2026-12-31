@@ -1,0 +1,11 @@
+test_batch (test_dsr.Test.test_batch) ... ok
+test_budget (test_dsr.Test.test_budget) ... ok
+test_gradient (test_dsr.Test.test_gradient) ... ok
+test_probe_isolation (test_dsr.Test.test_probe_isolation) ... ok
+test_split (test_dsr.Test.test_split) ... ok
+test_truth_table (test_dsr.Test.test_truth_table) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.639s
+
+OK
