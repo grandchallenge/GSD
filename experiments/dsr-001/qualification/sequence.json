@@ -1,0 +1,1 @@
+{"train": {"correct": 945, "mispaired": 17, "total": 1296}, "development": {"correct": 8385, "mispaired": 449, "total": 25568}, "parameters": 5538316, "seconds": 48.33045970700914, "peak_reserved": 182452224, "torch": "2.11.0+cu130", "gpu": "NVIDIA GeForce RTX 2080", "seed": 271828, "steps": 1500, "source": "ce001a12d87c535501218f1207982adc8dc093244e587d7e0c1f2036f5801c7a"}

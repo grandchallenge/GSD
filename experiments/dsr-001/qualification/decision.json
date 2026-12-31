@@ -1,0 +1,13 @@
+{
+  "training": 0.7291666666666666,
+  "development": 0.3279489987484355,
+  "mispaired": 0.017561013767209012,
+  "drop": 0.3103879849812265,
+  "control": 0.31046620775969963,
+  "checks": {
+    "training": false,
+    "development": true,
+    "pairing": true
+  },
+  "qualified": false
+}

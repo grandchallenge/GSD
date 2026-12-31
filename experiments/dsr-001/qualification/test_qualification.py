@@ -1,6 +1,7 @@
 import unittest
 from qualify import *
 from audit import audit, Path
+from challenge import challenge
 class Qualification(unittest.TestCase):
     def test_isolation(self):
         for i in range(1598):
@@ -12,7 +13,7 @@ class Qualification(unittest.TestCase):
         self.assertTrue(np.array_equal(predict(STATES[a],(STATES[a][:,[1,2,0]]+1)%4,STATES[b]),
                                       (STATES[b][:,[1,2,0]]+1)%4))
     def test_replay(self):
-        for f,fn in [('audit',audit),('qualification',evaluate)]:
+        for f,fn in [('audit',audit),('qualification',evaluate),('challenge',challenge)]:
             expected=json.loads(Path(__file__).with_name(f+'.json').read_text())
             self.assertEqual(json.loads(json.dumps(fn())),expected)
 if __name__=='__main__':unittest.main()
