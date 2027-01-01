@@ -27,6 +27,13 @@ def study(root):
         r=dict(unique=int(len(c)==1),queries=16,base_first=hits(candidates(base)[0]),
                base_vote=hits(vote(candidates(base))),null_vote=hits(vote(candidates(null))),
                pair_first=hits(c[0]),pair_vote=hits(vote(c)),unanimous=int((c==c[0]).all(0).sum()))
+        # Fit each output separately, dropping the common transformation constraint.
+        independent=[]
+        for k in range(3):
+            single=STATES[pairs[:,a],k]
+            keep=(single==STATES[t[a],k]).all(1)
+            independent.append(vote(STATES[pairs[keep][:,b],k]))
+        r['independent_outputs']=hits(np.stack(independent,1)@np.array([16,4,1]))
         for n,z in arrays.items():
             score=sum(z[i,:,k][:,STATES[:,k]] for k in range(3))
             guess=z[i].argmax(-1)@np.array([16,4,1])
