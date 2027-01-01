@@ -1,0 +1,22 @@
+{
+  "train": {
+    "correct": 1017,
+    "mispaired": 14,
+    "total": 1296
+  },
+  "development": {
+    "correct": 9125,
+    "mispaired": 439,
+    "total": 25568
+  },
+  "parameters": 5538316,
+  "seconds": 68.23271044300054,
+  "peak_reserved": 184549376,
+  "torch": "2.11.0+cu130",
+  "gpu": "NVIDIA GeForce RTX 2080",
+  "seed": 271828,
+  "steps": 3000,
+  "source": "97e1137788730ab7da22ee20d41c7177b5dfb952cb05408b9b6f82f0cc416274",
+  "updates": 3000,
+  "checkpoint": "971a70d8fe22dc52862cf0f33dac0a4313e34277e168bbed496caee692d732bf"
+}
